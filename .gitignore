@@ -1,0 +1,7 @@
+/bin/
+/mmkv-cli
+/mmkv-cli.exe
+*.test
+*.out
+*.log
+.DS_Store
